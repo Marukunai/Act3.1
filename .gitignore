@@ -1,0 +1,9 @@
+# Dependencias de Node
+/node_modules
+
+# Archivos sensibles y de configuración
+.env
+
+# Logs y cachés
+npm-debug.log*
+.DS_Store

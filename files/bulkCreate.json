@@ -1,0 +1,302 @@
+[
+    {
+        "pokedexId": 1,
+        "name": "Bulbasaur",
+        "generation": 1,
+        "types": ["Grass", "Poison"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 45,
+            "attack": 49,
+            "defense": 49,
+            "sp_attack": 65,
+            "sp_defense": 65,
+            "speed": 45
+        }
+    },
+    {
+        "pokedexId": 4,
+        "name": "Charmander",
+        "generation": 1,
+        "types": ["Fire"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 39,
+            "attack": 52,
+            "defense": 43,
+            "sp_attack": 60,
+            "sp_defense": 50,
+            "speed": 65
+        }
+    },
+    {
+        "pokedexId": 7,
+        "name": "Squirtle",
+        "generation": 1,
+        "types": ["Water"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 44,
+            "attack": 48,
+            "defense": 65,
+            "sp_attack": 50,
+            "sp_defense": 64,
+            "speed": 43
+        }
+    },
+    {
+        "pokedexId": 16,
+        "name": "Pidgey",
+        "generation": 1,
+        "types": ["Normal", "Flying"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 40,
+            "attack": 45,
+            "defense": 40,
+            "sp_attack": 35,
+            "sp_defense": 35,
+            "speed": 56
+        }
+    },
+    {
+        "pokedexId": 25,
+        "name": "Pikachu",
+        "generation": 1,
+        "types": ["Electric"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 35,
+            "attack": 55,
+            "defense": 40,
+            "sp_attack": 50,
+            "sp_defense": 50,
+            "speed": 90
+        }
+    },
+    {
+        "pokedexId": 52,
+        "name": "Meowth",
+        "generation": 1,
+        "types": ["Normal"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 40,
+            "attack": 45,
+            "defense": 35,
+            "sp_attack": 40,
+            "sp_defense": 40,
+            "speed": 90
+        }
+    },
+    {
+        "pokedexId": 63,
+        "name": "Abra",
+        "generation": 1,
+        "types": ["Psychic"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 25,
+            "attack": 20,
+            "defense": 15,
+            "sp_attack": 105,
+            "sp_defense": 55,
+            "speed": 90
+        }
+    },
+    {
+        "pokedexId": 66,
+        "name": "Machop",
+        "generation": 1,
+        "types": ["Fighting"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 70,
+            "attack": 80,
+            "defense": 50,
+            "sp_attack": 35,
+            "sp_defense": 35,
+            "speed": 35
+        }
+    },
+    {
+        "pokedexId": 79,
+        "name": "Slowpoke",
+        "generation": 1,
+        "types": ["Water", "Psychic"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 90,
+            "attack": 65,
+            "defense": 65,
+            "sp_attack": 40,
+            "sp_defense": 40,
+            "speed": 15
+        }
+    },
+    {
+        "pokedexId": 92,
+        "name": "Gastly",
+        "generation": 1,
+        "types": ["Ghost", "Poison"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 30,
+            "attack": 35,
+            "defense": 30,
+            "sp_attack": 100,
+            "sp_defense": 35,
+            "speed": 80
+        }
+    },
+    {
+        "pokedexId": 133,
+        "name": "Eevee",
+        "generation": 1,
+        "types": ["Normal"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 55,
+            "attack": 55,
+            "defense": 50,
+            "sp_attack": 45,
+            "sp_defense": 65,
+            "speed": 55
+        }
+    },
+    {
+        "pokedexId": 143,
+        "name": "Snorlax",
+        "generation": 1,
+        "types": ["Normal"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 160,
+            "attack": 110,
+            "defense": 65,
+            "sp_attack": 65,
+            "sp_defense": 110,
+            "speed": 30
+        }
+    },
+    {
+        "pokedexId": 149,
+        "name": "Dragonite",
+        "generation": 1,
+        "types": ["Dragon", "Flying"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 91,
+            "attack": 134,
+            "defense": 95,
+            "sp_attack": 100,
+            "sp_defense": 100,
+            "speed": 80
+        }
+    },
+    {
+        "pokedexId": 150,
+        "name": "Mewtwo",
+        "generation": 1,
+        "types": ["Psychic"],
+        "isLegendary": true,
+        "baseStats": {
+            "hp": 106,
+            "attack": 110,
+            "defense": 90,
+            "sp_attack": 154,
+            "sp_defense": 90,
+            "speed": 130
+        }
+    },
+    {
+        "pokedexId": 152,
+        "name": "Chikorita",
+        "generation": 2,
+        "types": ["Grass"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 45,
+            "attack": 49,
+            "defense": 65,
+            "sp_attack": 49,
+            "sp_defense": 65,
+            "speed": 45
+        }
+    },
+    {
+        "pokedexId": 250,
+        "name": "Ho-Oh",
+        "generation": 2,
+        "types": ["Fire", "Flying"],
+        "isLegendary": true,
+        "baseStats": {
+            "hp": 106,
+            "attack": 130,
+            "defense": 90,
+            "sp_attack": 110,
+            "sp_defense": 154,
+            "speed": 90
+        }
+    },
+    {
+        "pokedexId": 384,
+        "name": "Rayquaza",
+        "generation": 3,
+        "types": ["Dragon", "Flying"],
+        "isLegendary": true,
+        "baseStats": {
+            "hp": 105,
+            "attack": 150,
+            "defense": 90,
+            "sp_attack": 150,
+            "sp_defense": 90,
+            "speed": 95
+        }
+    },
+    {
+        "pokedexId": 658,
+        "name": "Greninja",
+        "generation": 6,
+        "types": ["Water", "Dark"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 72,
+            "attack": 95,
+            "defense": 67,
+            "sp_attack": 103,
+            "sp_defense": 71,
+            "speed": 122
+        }
+    },
+    {
+        "pokedexId": 808,
+        "name": "Meltan",
+        "generation": 7,
+        "types": ["Steel"],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 46,
+            "attack": 65,
+            "defense": 65,
+            "sp_attack": 55,
+            "sp_defense": 35,
+            "speed": 34
+        }
+    },
+    {
+        "pokedexId": 999,
+        "name": "Error P",
+        "generation": 1,
+        "types": [],
+        "isLegendary": false,
+        "baseStats": {
+            "hp": 10,
+            "attack": 10,
+            "defense": 10,
+            "sp_attack": 10,
+            "sp_defense": 10,
+            "speed": 10
+        }
+    }
+]

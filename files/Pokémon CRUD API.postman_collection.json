@@ -1,0 +1,262 @@
+{
+	"info": {
+		"_postman_id": "289ffe5a-65fe-4b98-b22b-ec9c943a06a5",
+		"name": "Pokémon CRUD API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40466533"
+	},
+	"item": [
+		{
+			"name": "1. POST - Crear (Masivo)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "[\n    {\n        \"pokedexId\": 7,\n        \"name\": \"Squirtle\",\n        \"generation\": 1,\n        \"types\": [\"Water\"],\n        \"isLegendary\": false,\n        \"baseStats\": {\n            \"hp\": 44,\n            \"attack\": 48,\n            \"defense\": 65,\n            \"sp_attack\": 50,\n            \"sp_defense\": 64,\n            \"speed\": 43\n        }\n    },\n    {\n        \"pokedexId\": 10,\n        \"name\": \"Caterpie\",\n        \"generation\": 1,\n        \"types\": [\"Bug\"],\n        \"isLegendary\": false,\n        \"baseStats\": {\n            \"hp\": 45,\n            \"attack\": 30,\n            \"defense\": 35,\n            \"sp_attack\": 20,\n            \"sp_defense\": 20,\n            \"speed\": 45\n        }\n    }\n]",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon"
+					]
+				},
+				"description": "Inserta uno o más Pokémon. En esta prueba, insertaremos a Squirtle y Caterpie."
+			},
+			"response": []
+		},
+		{
+			"name": "1. POST - Crear (Masivo, con errores)",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "[\r\n    {\r\n        \"pokedexId\": 1,\r\n        \"name\": \"Bulbasaur\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Grass\", \"Poison\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 45,\r\n            \"attack\": 49,\r\n            \"defense\": 49,\r\n            \"sp_attack\": 65,\r\n            \"sp_defense\": 65,\r\n            \"speed\": 45\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 4,\r\n        \"name\": \"Charmander\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Fire\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 39,\r\n            \"attack\": 52,\r\n            \"defense\": 43,\r\n            \"sp_attack\": 60,\r\n            \"sp_defense\": 50,\r\n            \"speed\": 65\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 7,\r\n        \"name\": \"Squirtle\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Water\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 44,\r\n            \"attack\": 48,\r\n            \"defense\": 65,\r\n            \"sp_attack\": 50,\r\n            \"sp_defense\": 64,\r\n            \"speed\": 43\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 16,\r\n        \"name\": \"Pidgey\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Normal\", \"Flying\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 40,\r\n            \"attack\": 45,\r\n            \"defense\": 40,\r\n            \"sp_attack\": 35,\r\n            \"sp_defense\": 35,\r\n            \"speed\": 56\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 25,\r\n        \"name\": \"Pikachu\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Electric\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 35,\r\n            \"attack\": 55,\r\n            \"defense\": 40,\r\n            \"sp_attack\": 50,\r\n            \"sp_defense\": 50,\r\n            \"speed\": 90\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 52,\r\n        \"name\": \"Meowth\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Normal\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 40,\r\n            \"attack\": 45,\r\n            \"defense\": 35,\r\n            \"sp_attack\": 40,\r\n            \"sp_defense\": 40,\r\n            \"speed\": 90\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 63,\r\n        \"name\": \"Abra\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Psychic\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 25,\r\n            \"attack\": 20,\r\n            \"defense\": 15,\r\n            \"sp_attack\": 105,\r\n            \"sp_defense\": 55,\r\n            \"speed\": 90\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 66,\r\n        \"name\": \"Machop\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Fighting\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 70,\r\n            \"attack\": 80,\r\n            \"defense\": 50,\r\n            \"sp_attack\": 35,\r\n            \"sp_defense\": 35,\r\n            \"speed\": 35\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 79,\r\n        \"name\": \"Slowpoke\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Water\", \"Psychic\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 90,\r\n            \"attack\": 65,\r\n            \"defense\": 65,\r\n            \"sp_attack\": 40,\r\n            \"sp_defense\": 40,\r\n            \"speed\": 15\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 92,\r\n        \"name\": \"Gastly\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Ghost\", \"Poison\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 30,\r\n            \"attack\": 35,\r\n            \"defense\": 30,\r\n            \"sp_attack\": 100,\r\n            \"sp_defense\": 35,\r\n            \"speed\": 80\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 133,\r\n        \"name\": \"Eevee\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Normal\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 55,\r\n            \"attack\": 55,\r\n            \"defense\": 50,\r\n            \"sp_attack\": 45,\r\n            \"sp_defense\": 65,\r\n            \"speed\": 55\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 143,\r\n        \"name\": \"Snorlax\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Normal\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 160,\r\n            \"attack\": 110,\r\n            \"defense\": 65,\r\n            \"sp_attack\": 65,\r\n            \"sp_defense\": 110,\r\n            \"speed\": 30\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 149,\r\n        \"name\": \"Dragonite\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Dragon\", \"Flying\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 91,\r\n            \"attack\": 134,\r\n            \"defense\": 95,\r\n            \"sp_attack\": 100,\r\n            \"sp_defense\": 100,\r\n            \"speed\": 80\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 150,\r\n        \"name\": \"Mewtwo\",\r\n        \"generation\": 1,\r\n        \"types\": [\"Psychic\"],\r\n        \"isLegendary\": true,\r\n        \"baseStats\": {\r\n            \"hp\": 106,\r\n            \"attack\": 110,\r\n            \"defense\": 90,\r\n            \"sp_attack\": 154,\r\n            \"sp_defense\": 90,\r\n            \"speed\": 130\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 152,\r\n        \"name\": \"Chikorita\",\r\n        \"generation\": 2,\r\n        \"types\": [\"Grass\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 45,\r\n            \"attack\": 49,\r\n            \"defense\": 65,\r\n            \"sp_attack\": 49,\r\n            \"sp_defense\": 65,\r\n            \"speed\": 45\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 250,\r\n        \"name\": \"Ho-Oh\",\r\n        \"generation\": 2,\r\n        \"types\": [\"Fire\", \"Flying\"],\r\n        \"isLegendary\": true,\r\n        \"baseStats\": {\r\n            \"hp\": 106,\r\n            \"attack\": 130,\r\n            \"defense\": 90,\r\n            \"sp_attack\": 110,\r\n            \"sp_defense\": 154,\r\n            \"speed\": 90\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 384,\r\n        \"name\": \"Rayquaza\",\r\n        \"generation\": 3,\r\n        \"types\": [\"Dragon\", \"Flying\"],\r\n        \"isLegendary\": true,\r\n        \"baseStats\": {\r\n            \"hp\": 105,\r\n            \"attack\": 150,\r\n            \"defense\": 90,\r\n            \"sp_attack\": 150,\r\n            \"sp_defense\": 90,\r\n            \"speed\": 95\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 658,\r\n        \"name\": \"Greninja\",\r\n        \"generation\": 6,\r\n        \"types\": [\"Water\", \"Dark\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 72,\r\n            \"attack\": 95,\r\n            \"defense\": 67,\r\n            \"sp_attack\": 103,\r\n            \"sp_defense\": 71,\r\n            \"speed\": 122\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 808,\r\n        \"name\": \"Meltan\",\r\n        \"generation\": 7,\r\n        \"types\": [\"Steel\"],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 46,\r\n            \"attack\": 65,\r\n            \"defense\": 65,\r\n            \"sp_attack\": 55,\r\n            \"sp_defense\": 35,\r\n            \"speed\": 34\r\n        }\r\n    },\r\n    {\r\n        \"pokedexId\": 999,\r\n        \"name\": \"Error P\",\r\n        \"generation\": 1,\r\n        \"types\": [],\r\n        \"isLegendary\": false,\r\n        \"baseStats\": {\r\n            \"hp\": 10,\r\n            \"attack\": 10,\r\n            \"defense\": 10,\r\n            \"sp_attack\": 10,\r\n            \"sp_defense\": 10,\r\n            \"speed\": 10\r\n        }\r\n    }\r\n]"
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "1. POST - Crear (Simple)",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"pokedexId\": 777,\r\n    \"name\": \"Togedemaru\",\r\n    \"generation\": 7,\r\n    \"types\": [\"Electric\", \"Steel\"],\r\n    \"isLegendary\": false,\r\n    \"baseStats\": {\r\n        \"hp\": 65,\r\n        \"attack\": 98,\r\n        \"defense\": 63,\r\n        \"sp_attack\": 40,\r\n        \"sp_defense\": 73,\r\n        \"speed\": 96\r\n    }\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "2. GET - Obtener Todos",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon"
+					]
+				},
+				"description": "Debe devolver el listado completo (Bulbasaur, Charmander + los nuevos)."
+			},
+			"response": []
+		},
+		{
+			"name": "2. GET - Obtener Todos Filtrado",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon?type=electric",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon"
+					],
+					"query": [
+						{
+							"key": "type",
+							"value": "electric"
+						}
+					]
+				},
+				"description": "Debe devolver el listado completo (Bulbasaur, Charmander + los nuevos)."
+			},
+			"response": []
+		},
+		{
+			"name": "3. GET - Obtener por ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon/68ff38168c9757a3338ae1c7",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon",
+						"68ff38168c9757a3338ae1c7"
+					]
+				},
+				"description": "Obtiene un único Pokémon por su _id de MongoDB. **IMPORTANTE: Reemplaza el ID de ejemplo con tu ID real de Bulbasaur**."
+			},
+			"response": []
+		},
+		{
+			"name": "4. PUT - Actualizar por ID (Valid)",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Bulbasaur\",\n    \"isLegendary\": true,\n    \"baseStats\": {\n        \"hp\": 60,         \n        \"attack\": 49,     \n        \"defense\": 49,    \n        \"sp_attack\": 65,  \n        \"sp_defense\": 65, \n        \"speed\": 45       \n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon/68ff38168c9757a3338ae1c7",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon",
+						"68ff38168c9757a3338ae1c7"
+					]
+				},
+				"description": "Actualiza el documento. **IMPORTANTE: Reemplaza el ID de ejemplo con tu ID real de Bulbasaur**."
+			},
+			"response": []
+		},
+		{
+			"name": "4. PUT - Actualizar por ID (Not Valid)",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"bulbasaur evolucionado\",\n    \"isLegendary\": true,\n    \"baseStats\": {\n        \"hp\": 60\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon/68ff38168c9757a3338ae1c7",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon",
+						"68ff38168c9757a3338ae1c7"
+					]
+				},
+				"description": "Actualiza el documento. **IMPORTANTE: Reemplaza el ID de ejemplo con tu ID real de Bulbasaur**."
+			},
+			"response": []
+		},
+		{
+			"name": "5. DELETE - Eliminar por ID",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/api/pokemon/68ff38168c9757a3338ae1c7",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"api",
+						"pokemon",
+						"68ff38168c9757a3338ae1c7"
+					]
+				},
+				"description": "Elimina un Pokémon. Usamos el ID de Charmander. **IMPORTANTE: Reemplaza el ID de ejemplo con tu ID real de Charmander**."
+			},
+			"response": []
+		}
+	]
+}
